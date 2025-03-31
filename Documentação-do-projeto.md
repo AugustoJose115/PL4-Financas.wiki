@@ -2,22 +2,20 @@
 
 ## 1. Apresentação do projeto
 
-O FinanceHub tem como objetivo fornecer análises sobre mercados, investimentos e macroeconomia. Com uma abordagem baseada em dados e visão crítica, buscamos ajudar investidores e entusiastas a tomar decisões mais embasadas.
+O FinanceHub tem como objetivo ser uma plataforma de ensino sobre o mercado financeiro, que forneça análises sobre mercados, investimentos e macroeconomia. Com uma abordagem baseada em uma didática simples e visão crítica, buscamos ajudar as pessoas a entender mais desse mundo.
 
-Em um mundo onde a informação financeira é abundante, mas nem sempre clara, queremos oferecer insights estratégicos e acessíveis, conectando teoria econômica à prática do mercado. Seja para entender tendências globais ou oportunidades de investimento, nossa missão é transformar conhecimento em ação.
+**Motivação:**
+
+Em um mundo onde a informação financeira é abundante, mas nem sempre clara, queremos oferecer insights estratégicos e acessíveis, conectando teoria econômica à prática do mercado. Seja para entender tendências globais ou oportunidades de investimento, nossa missão é transformar conhecimento em ação. Entender essa linguagem é essencial para saber o que se passa no nosso mundo.
 
 ## Entendimento do negócio
-No cenário atual, muitas pessoas enfrentam dificuldades em organizar suas finanças e investir de forma estratégica. A falta de educação financeira e ferramentas intuitivas impede a otimização do patrimônio e a independência financeira.
+No cenário atual, muitas pessoas enfrentam dificuldades em compreender esse mercado e como se aproveitar dele. A falta de educação financeira e ferramentas intuitivas impedem a otimização do ensino nessa área.
 
 **Stakeholders:**
 
-* Usuários individuais: Pessoas que buscam controlar gastos, definir metas e investir melhor.
+* Usuários individuais: Pessoas que buscam investir melhor e compreender a linguagem do mercado.
 
 * Pequenos investidores: Indivíduos interessados em análise de mercado e estratégias de investimento.
-
-* Empresas: Pequenos negócios que precisam gerenciar fluxo de caixa e despesas.
-
-* Instituições financeiras: Podem utilizar a plataforma para entender o comportamento do usuário e oferecer produtos personalizados.
 
 **Necessidades:**
 
@@ -27,7 +25,7 @@ No cenário atual, muitas pessoas enfrentam dificuldades em organizar suas finan
 
 * Relatórios e dashboards intuitivos.
 
-* Educação financeira integrada à plataforma.
+* Educação financeira e econômica integrada à plataforma.
 
 ## Requisitos
 
@@ -35,11 +33,7 @@ No cenário atual, muitas pessoas enfrentam dificuldades em organizar suas finan
 
 * O sistema deve permitir o cadastro de usuários.
 
-* Deve ser possível registrar receitas e despesas.
-
 * A plataforma deve gerar relatórios financeiros personalizados.
-
-* Os usuários podem definir e acompanhar metas financeiras.
 
 * A plataforma deve fornecer análise de investimentos com gráficos interativos.
 
