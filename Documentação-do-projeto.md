@@ -29,7 +29,7 @@ No cenário atual, muitas pessoas enfrentam dificuldades em compreender esse mer
 
 ## Requisitos
 
-**3.1 Requisitos Funcionais**
+**Requisitos Funcionais**
 
 * O sistema deve permitir o cadastro de usuários.
 
@@ -37,7 +37,7 @@ No cenário atual, muitas pessoas enfrentam dificuldades em compreender esse mer
 
 * A plataforma deve fornecer análise de investimentos com gráficos interativos.
 
-**3.2 Requisitos Não Funcionais**
+**Requisitos Não Funcionais**
 
 * O sistema deve estar disponível 24 horas por dia.
 
