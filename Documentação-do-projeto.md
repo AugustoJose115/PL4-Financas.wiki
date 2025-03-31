@@ -2,7 +2,7 @@
 
 ## 1. Apresentação do projeto
 
-Nossa plataforma de finanças tem como objetivo fornecer análises sobre mercados, investimentos e macroeconomia. Com uma abordagem baseada em dados e visão crítica, buscamos ajudar investidores e entusiastas a tomar decisões mais embasadas.
+O FinanceHub tem como objetivo fornecer análises sobre mercados, investimentos e macroeconomia. Com uma abordagem baseada em dados e visão crítica, buscamos ajudar investidores e entusiastas a tomar decisões mais embasadas.
 
 Em um mundo onde a informação financeira é abundante, mas nem sempre clara, queremos oferecer insights estratégicos e acessíveis, conectando teoria econômica à prática do mercado. Seja para entender tendências globais ou oportunidades de investimento, nossa missão é transformar conhecimento em ação.
 
